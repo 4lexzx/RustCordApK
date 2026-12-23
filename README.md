@@ -12,7 +12,7 @@ Sin Electron, sin navegador, sin WebView: **un solo proceso nativo** (Rust + egu
 2. Ábrelo en el teléfono y acepta instalarlo (Android pedirá permiso para instalar desde el navegador/archivos si es la primera vez).
 3. Abre **RustCord**: entra **de frente a la página oficial de Discord** (discord.com/login) dentro de la app, igual que el login del RustCord de PC abre su página al arrancar. Escribes tu correo y contraseña ahí —solo la página de Discord los ve— y al terminar, la app entra con tu sesión y la recuerda. Si sales sin entrar, la tarjeta de acceso te deja reintentarlo, **«Probar el modo demo»** sin cuenta o pegar un token a mano (avanzado).
 
-> La APK pesa ~10.5 MB: es el binario nativo de Rust, sin Electron ni motor de navegador para la interfaz (el WebView solo aparece en el acceso, como en PC).
+> La APK pesa ~13 MB: es el binario nativo de Rust, sin Electron ni motor de navegador para la interfaz (el WebView solo aparece en el acceso, como en PC).
 
 La APK va firmada con clave de debug: sirve para probar; las actualizaciones se instalan encima sin perder el token guardado.
 
@@ -24,7 +24,9 @@ La APK va firmada con clave de debug: sirve para probar; las actualizaciones se 
 - ✅ Leer mensajes (historial REST) y recibirlos en vivo por el gateway — sin sondear, por eso gasta poco
 - ✅ Enviar mensajes
 - ✅ Modo demo sin cuenta para probar la interfaz
-- 🚧 En camino: voz/video (el crate `voice` de RustCord desktop ya existe y compila el mismo camino), imágenes/adjuntos, notificaciones
+- ✅ **Canales de voz funcionando**: unirse/salir con el mismo crate `voice` del desktop (Opus + cifrado DAVE), ver quién está en cada sala, anillo verde al hablar, silenciarse/ensordecerse y salir desde el panel «Conectado» (pide permiso de micrófono al tocar una sala)
+- ✅ Fotos reales: iconos de servidores y avatares de usuarios/DMs/miembros desde el CDN de Discord
+- 🚧 En camino: video/Go Live (cámaras y compartir pantalla del crate `voice`), imágenes/adjuntos en el chat, notificaciones push
 
 ## 🖼️ Capturas (Galaxy A34, hardware real)
 
