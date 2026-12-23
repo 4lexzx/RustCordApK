@@ -10,7 +10,9 @@ Sin Electron, sin navegador, sin WebView: **un solo proceso nativo** (Rust + egu
 
 1. Descarga **`RustCord-Android.apk`** (arm64-v8a, Android 8.0 o superior) desde este repo o desde la sección [Releases](https://github.com/4lexzx/RustCordApK/releases).
 2. Ábrelo en el teléfono y acepta instalarlo (Android pedirá permiso para instalar desde el navegador/archivos si es la primera vez).
-3. Abre **RustCord** y toca **«Iniciar sesión con Discord»**: se abre la página oficial de Discord (discord.com/login) dentro de la app, como el login del RustCord de PC. Escribes tu correo y contraseña ahí —solo la página de Discord los ve— y al terminar, la app entra con tu sesión. También puedes **«Probar el modo demo»** sin cuenta, o pegar un token a mano en el modo avanzado.
+3. Abre **RustCord**: entra **de frente a la página oficial de Discord** (discord.com/login) dentro de la app, igual que el login del RustCord de PC abre su página al arrancar. Escribes tu correo y contraseña ahí —solo la página de Discord los ve— y al terminar, la app entra con tu sesión y la recuerda. Si sales sin entrar, la tarjeta de acceso te deja reintentarlo, **«Probar el modo demo»** sin cuenta o pegar un token a mano (avanzado).
+
+> La APK pesa ~10.5 MB: es el binario nativo de Rust, sin Electron ni motor de navegador para la interfaz (el WebView solo aparece en el acceso, como en PC).
 
 La APK va firmada con clave de debug: sirve para probar; las actualizaciones se instalan encima sin perder el token guardado.
 
@@ -26,9 +28,9 @@ La APK va firmada con clave de debug: sirve para probar; las actualizaciones se 
 
 ## 🖼️ Capturas (Galaxy A34, hardware real)
 
-| Acceso | Chat (demo) |
-|---|---|
-| ![Acceso](capturas/acceso.png) | ![Chat demo](capturas/chat-demo.png) |
+| Acceso real de Discord | Chat (demo) | Canales |
+|---|---|---|
+| ![Login de Discord](capturas/login-discord-real.png) | ![Chat demo](capturas/chat-demo.png) | ![Canales](capturas/canales.png) |
 
 ## 🔒 Privacidad
 
